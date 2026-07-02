@@ -7,26 +7,26 @@ int main(){
     int rows = 3;
     int cols = 2;
 
-    // input array element from user
+   // input array elements from user
     cout << "Enter " << rows * cols  << " elements: "; 
      for(int i = 0; i < rows; i++){
         for(int j = 0; j < cols; j++){
               cin >> matrix[i][j];
         }
      }
-     // finding number greater then 5
+   // finding numbers greater than 5
     bool found = false;
      for(int i = 0 ; i < rows ; i++){
         for(int j = 0; j < cols; j++){
              if(matrix[i][j] > 5 ){
-                  cout << "Values Greater than 5: "<< matrix[i][j] <<endl;
+            cout << "Values greater than 5: " << matrix[i][j] << endl;
                   found = true;     
              }
         }
      }
-// incase none
+// in case none
 if(!found){
-    cout << "none";
+    cout << "None";
 }
 cout <<endl;
 
@@ -37,6 +37,6 @@ cout <<endl;
               sum +=matrix[i][j];
         }
      }
-      cout << "Sum of Whole Matrix: "<< sum ; 
+      cout << "Sum of whole matrix: " << sum ; 
 }
 
